@@ -15,6 +15,16 @@ drops everything the client tries to send.
 To update, run a newer setup the same way (close the viewer's windows first). To remove the viewer, delete
 `%LOCALAPPDATA%\Programs\dog-viewer`.
 
+## In the window
+
+- **Mouse wheel** over the map zooms out, up to about ×5 — as far as the server sends ships. The interface stays
+  its size. Alt+wheel stays the game's own drone scale.
+- **View → Hide background** drops the stars, the background and the planets.
+- **View → Show cloaked ships** draws cloaked ships the way the game draws your own cloaked ship.
+- **View → Reset zoom**.
+
+These stay as you leave them, for every window. Only the picture changes: nothing here reaches the game.
+
 ## Inside
 
 Electron 11 with the PPAPI Flash Player 34 — the last pair that still plays Flash — and the viewer's own small
