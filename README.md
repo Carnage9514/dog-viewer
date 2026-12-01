@@ -12,8 +12,10 @@ drops everything the client tries to send.
    The setup is not signed: if Windows says it protected your PC, choose **More info → Run anyway**.
 3. Press **Eye** on a bot's Live tab. The browser asks once per bot whether to open the D.O.G. viewer.
 
-To update, run a newer setup the same way (close the viewer's windows first). To remove the viewer, delete
-`%LOCALAPPDATA%\Programs\dog-viewer`.
+From 1.2.0 on the viewer updates itself: when it starts for an Eye press, it asks GitHub for the latest release
+and, if that is newer, downloads it, checks its signature and installs it, then opens the same window. If GitHub
+does not answer, it opens as it is. An older viewer is updated by running a newer setup the same way (close the
+viewer's windows first). To remove the viewer, delete `%LOCALAPPDATA%\Programs\dog-viewer`.
 
 ## In the window
 
