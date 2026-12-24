@@ -40,7 +40,8 @@ own setting, and it changes for the game's own client too.
 
 ## If something goes wrong
 
-- The first start fetches the game's pictures from the game's own servers, about 40 MB; the window fills up as they come. The
+- The first start fetches the game's pictures from the game's own servers, about 40 MB: the window stays black for some seconds,
+  then the game's connection window stands in it until the picture is there. Later starts take a second or two. The
   pictures of 2009 and 2013 come from GitHub, once such a style is chosen; where it cannot be reached, today's stay.
 - The viewer writes what it does to `%LOCALAPPDATA%\DOG\viewer\viewer.log`.
 - Without a video card (a server over the remote desktop, a virtual machine) the window draws on the processor, 20 frames a
