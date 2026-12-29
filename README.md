@@ -31,9 +31,13 @@ the game's pictures it keeps are in `%LOCALAPPDATA%\DOG\game`.
   protection and the mixer are off until you choose.
 - **The game's chat** opens from its icon in the bar at the top left: the rooms, the whispers, the commands. Everybody reads it;
   writing takes the license that flying does. It is there while **Show chat**, on the settings' Interface tab, is on.
+- **The game's windows** open from their icons, as in the game, and their buttons act: crafting, the rankings, the Armory, the
+  Galaxy Trek, Ship Warp, Dispatch, the Galaxy Gates, the events' own. What a button there costs is spent on the account, as in the
+  game. Acting takes the license that flying does. A grey icon has no window here, or the bot is too old for it.
 - **Open config mode**, on the settings' Interface tab, moves and turns the bars, as in the game; a window is moved by its title.
-- Beside a bot at work a click on the map sends the ship there between its tasks; the rest is the bot's. A bot too old for all
-  this shows neither Play nor Pause: the window then only watches.
+- Beside a bot at work a click on the map sends the ship there between its tasks, and the item bar, the configuration, the laser,
+  the rocket and the P.E.T. answer you too; the bot goes back to its own round, formation and configuration within seconds. The
+  rest is the bot's. A bot too old for all this shows neither Play nor Pause: the window then only watches.
 
 These stay as you leave them, on this computer. Nothing of them reaches the game account but **Show chat**: that is the account's
 own setting, and it changes for the game's own client too.
